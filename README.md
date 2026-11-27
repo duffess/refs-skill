@@ -29,6 +29,7 @@ Uma skill para o [Claude Code](https://claude.com/claude-code) com 65 sites de r
 - [Manter uma cópia no Obsidian (opcional)](#manter-uma-cópia-no-obsidian-opcional)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Contribuir](#contribuir)
+- [Licença](#licença)
 
 ---
 
@@ -250,3 +251,7 @@ Conhece um site de referência bom que não está na lista? Abra um pull request
 3. No pull request, diga em uma frase por que o site merece entrar.
 
 Também vale abrir uma issue para avisar de link quebrado ou sugerir um modo novo.
+
+## Licença
+
+[MIT](LICENSE). Você pode usar, copiar, modificar e distribuir a skill, inclusive em trabalho comercial, desde que mantenha o aviso de licença. A licença vale para os arquivos deste repositório. Os sites da lista, e tudo o que eles mostram, continuam sendo dos seus autores.
